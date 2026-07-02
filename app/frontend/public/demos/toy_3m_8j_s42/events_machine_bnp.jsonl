@@ -1,0 +1,44 @@
+{"type": "log", "text": "loading data: /home/yoonju/aiscientist/aiscientist-coluna/benchmark/GAP/toy-example/toy_3m_8j_s42.json"}
+{"type": "log", "text": "machines=3  jobs=8"}
+{"type": "log", "text": "decomposition: machine"}
+{"type": "log", "text": "optimizing"}
+{"type": "log", "text": "Coluna"}
+{"type": "log", "text": "Version 0.8.2 | https://github.com/atoptima/Coluna.jl"}
+{"type": "bb_open", "id": 1, "parent": null, "depth": 0}
+{"type": "colgen", "node": 1, "iter": 1, "cols": 3, "cuts": 0, "db": -59297.0, "mlp": 110000.0, "pb": null}
+{"type": "colgen", "node": 1, "iter": 2, "cols": 3, "cuts": 0, "db": -79374.0, "mlp": 30508.0, "pb": null}
+{"type": "colgen", "node": 1, "iter": 3, "cols": 3, "cuts": 0, "db": -40125.0, "mlp": 20424.0, "pb": null}
+{"type": "colgen", "node": 1, "iter": 4, "cols": 3, "cuts": 0, "db": -27258.5, "mlp": 10380.0, "pb": null}
+{"type": "colgen", "node": 1, "iter": 5, "cols": 3, "cuts": 0, "db": -88564.0, "mlp": 10209.0, "pb": null}
+{"type": "colgen", "node": 1, "iter": 6, "cols": 3, "cuts": 0, "db": 113.3333, "mlp": 307.6667, "pb": null}
+{"type": "log", "text": "[ Info: Improving primal solution with value 226.0 is found during column generation"}
+{"type": "colgen", "node": 1, "iter": 7, "cols": 3, "cuts": 0, "db": -51.0, "mlp": 226.0, "pb": 226.0}
+{"type": "colgen", "node": 1, "iter": 8, "cols": 3, "cuts": 0, "db": 99.0, "mlp": 226.0, "pb": 226.0}
+{"type": "colgen", "node": 1, "iter": 9, "cols": 3, "cuts": 0, "db": 136.5, "mlp": 226.0, "pb": 226.0}
+{"type": "colgen", "node": 1, "iter": 10, "cols": 3, "cuts": 0, "db": 51.0, "mlp": 226.0, "pb": 226.0}
+{"type": "log", "text": "[ Info: Improving primal solution with value 219.0 is found during column generation"}
+{"type": "colgen", "node": 1, "iter": 11, "cols": 3, "cuts": 0, "db": 139.0, "mlp": 219.0, "pb": 219.0}
+{"type": "colgen", "node": 1, "iter": 12, "cols": 3, "cuts": 0, "db": 156.0, "mlp": 219.0, "pb": 219.0}
+{"type": "colgen", "node": 1, "iter": 13, "cols": 2, "cuts": 0, "db": 181.0, "mlp": 201.0, "pb": 219.0}
+{"type": "colgen", "node": 1, "iter": 14, "cols": 1, "cuts": 0, "db": 187.0, "mlp": 201.0, "pb": 219.0}
+{"type": "log", "text": "[ Info: Improving primal solution with value 187.0 is found during column generation"}
+{"type": "colgen", "node": 1, "iter": 15, "cols": 0, "cuts": 0, "db": 187.0, "mlp": 187.0, "pb": 187.0}
+{"type": "bb_close", "id": 1, "db": 187.0, "pb": 187.0, "status": "optimal"}
+{"type": "log", "text": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"}
+{"type": "log", "text": "                                 Time                    Allocations      "}
+{"type": "log", "text": "                        \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500   \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"}
+{"type": "log", "text": "   Tot / % measured:       5124087h /   0.0%          2.80GiB /  46.7%    "}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Section         ncalls     time    %tot     avg     alloc    %tot      avg"}
+{"type": "log", "text": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"}
+{"type": "log", "text": "Coluna               1    11.2s  100.0%   11.2s   1.31GiB  100.0%  1.31GiB"}
+{"type": "log", "text": "  SolveLpForm       15    580ms    5.2%  38.7ms   42.0MiB    3.1%  2.80MiB"}
+{"type": "log", "text": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"}
+{"type": "log", "text": "[ Info: Terminated"}
+{"type": "log", "text": "[ Info: Primal bound: 187.0"}
+{"type": "log", "text": "[ Info: Dual bound: 187.0000000000001"}
+{"type": "log", "text": "termination status = OPTIMAL"}
+{"type": "log", "text": "primal status      = FEASIBLE_POINT"}
+{"type": "log", "text": "objective value    = 187.0"}
+{"type": "result", "status": "OPTIMAL", "objective": 187.0, "db": 187.0000000000001, "pb": 187.0, "gap": 6.079510038589092e-16, "runtime": 15.667, "nodes": -1}
+{"type": "done"}

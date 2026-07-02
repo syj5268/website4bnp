@@ -1,0 +1,131 @@
+{"type": "log", "text": "loading data: /home/yoonju/aiscientist/aiscientist-coluna/benchmark/CFLP/toy-example/toy_6f_14c_s42.txt"}
+{"type": "log", "text": "facilities=6  clients=14  pairs=64"}
+{"type": "log", "text": "decomposition: facility"}
+{"type": "log", "text": "optimizing"}
+{"type": "log", "text": "Coluna"}
+{"type": "log", "text": "Version 0.8.2 | https://github.com/atoptima/Coluna.jl"}
+{"type": "bb_open", "id": 1, "parent": null, "depth": 0}
+{"type": "colgen", "node": 1, "iter": 1, "cols": 6, "cuts": 0, "db": -235676.4, "mlp": 160000.0, "pb": null}
+{"type": "colgen", "node": 1, "iter": 2, "cols": 6, "cuts": 0, "db": -193806.2, "mlp": 96457.8, "pb": null}
+{"type": "colgen", "node": 1, "iter": 3, "cols": 6, "cuts": 0, "db": -173626.5, "mlp": 54320.3, "pb": null}
+{"type": "colgen", "node": 1, "iter": 4, "cols": 6, "cuts": 0, "db": -126090.6556, "mlp": 40865.7111, "pb": null}
+{"type": "colgen", "node": 1, "iter": 5, "cols": 6, "cuts": 0, "db": -44901.65, "mlp": 29549.45, "pb": null}
+{"type": "colgen", "node": 1, "iter": 6, "cols": 6, "cuts": 0, "db": -105638.5, "mlp": 24626.2, "pb": null}
+{"type": "colgen", "node": 1, "iter": 7, "cols": 6, "cuts": 0, "db": -44292.5778, "mlp": 17303.7333, "pb": null}
+{"type": "colgen", "node": 1, "iter": 8, "cols": 6, "cuts": 0, "db": -82711.35, "mlp": 3682.6875, "pb": null}
+{"type": "colgen", "node": 1, "iter": 9, "cols": 6, "cuts": 0, "db": -287.4121, "mlp": 2087.6515, "pb": null}
+{"type": "colgen", "node": 1, "iter": 10, "cols": 6, "cuts": 0, "db": 816.9906, "mlp": 2035.0188, "pb": null}
+{"type": "colgen", "node": 1, "iter": 11, "cols": 6, "cuts": 0, "db": 1059.6182, "mlp": 1867.5636, "pb": null}
+{"type": "colgen", "node": 1, "iter": 12, "cols": 6, "cuts": 0, "db": 1146.2818, "mlp": 1737.0909, "pb": null}
+{"type": "colgen", "node": 1, "iter": 13, "cols": 5, "cuts": 0, "db": 1051.0833, "mlp": 1582.69, "pb": null}
+{"type": "colgen", "node": 1, "iter": 14, "cols": 4, "cuts": 0, "db": 1075.0056, "mlp": 1527.2, "pb": null}
+{"type": "colgen", "node": 1, "iter": 15, "cols": 5, "cuts": 0, "db": 1197.1, "mlp": 1511.2, "pb": null}
+{"type": "colgen", "node": 1, "iter": 16, "cols": 5, "cuts": 0, "db": 1061.605, "mlp": 1472.0, "pb": null}
+{"type": "colgen", "node": 1, "iter": 17, "cols": 3, "cuts": 0, "db": 1330.4, "mlp": 1461.7571, "pb": null}
+{"type": "colgen", "node": 1, "iter": 18, "cols": 3, "cuts": 0, "db": 1382.2929, "mlp": 1461.7571, "pb": null}
+{"type": "colgen", "node": 1, "iter": 19, "cols": 2, "cuts": 0, "db": 1438.9967, "mlp": 1460.1533, "pb": null}
+{"type": "colgen", "node": 1, "iter": 20, "cols": 3, "cuts": 0, "db": 1437.96, "mlp": 1454.22, "pb": null}
+{"type": "colgen", "node": 1, "iter": 21, "cols": 0, "cuts": 0, "db": 1454.22, "mlp": 1454.22, "pb": null}
+{"type": "log", "text": "[ Info: Heuristic Restricted Master IP found improving primal solution with value 1552.6"}
+{"type": "bb_close", "id": 1, "db": 1454.22, "pb": 1552.6, "status": "branched"}
+{"type": "bb_open", "id": 2, "parent": 1, "depth": 1}
+{"type": "bb_open", "id": 3, "parent": 1, "depth": 1}
+{"type": "bb_open", "id": 3, "parent": 1, "depth": 1}
+{"type": "colgen", "node": 3, "iter": 1, "cols": 4, "cuts": 0, "db": 1169.4, "mlp": 1515.2714, "pb": 1552.6}
+{"type": "colgen", "node": 3, "iter": 2, "cols": 3, "cuts": 0, "db": 1385.62, "mlp": 1485.36, "pb": 1552.6}
+{"type": "colgen", "node": 3, "iter": 3, "cols": 3, "cuts": 0, "db": 1395.58, "mlp": 1485.36, "pb": 1552.6}
+{"type": "colgen", "node": 3, "iter": 4, "cols": 2, "cuts": 0, "db": 1471.97, "mlp": 1485.36, "pb": 1552.6}
+{"type": "colgen", "node": 3, "iter": 5, "cols": 0, "cuts": 0, "db": 1485.36, "mlp": 1485.36, "pb": 1552.6}
+{"type": "bb_close", "id": 3, "db": 1485.36, "pb": 1552.6, "status": "branched"}
+{"type": "bb_open", "id": 4, "parent": 3, "depth": 2}
+{"type": "bb_open", "id": 5, "parent": 3, "depth": 2}
+{"type": "bb_open", "id": 5, "parent": 3, "depth": 2}
+{"type": "colgen", "node": 5, "iter": 1, "cols": 5, "cuts": 0, "db": 982.4, "mlp": 1561.6, "pb": 1552.6}
+{"type": "colgen", "node": 5, "iter": 2, "cols": 5, "cuts": 0, "db": 1374.55, "mlp": 1561.6, "pb": 1552.6}
+{"type": "colgen", "node": 5, "iter": 3, "cols": 3, "cuts": 0, "db": 1483.4333, "mlp": 1558.0667, "pb": 1552.6}
+{"type": "colgen", "node": 5, "iter": 4, "cols": 1, "cuts": 0, "db": 1540.575, "mlp": 1554.65, "pb": 1552.6}
+{"type": "colgen", "node": 5, "iter": 5, "cols": 0, "cuts": 0, "db": 1550.6286, "mlp": 1550.6286, "pb": 1552.6}
+{"type": "bb_close", "id": 5, "db": 1550.628571, "pb": 1552.6, "status": "branched"}
+{"type": "bb_open", "id": 6, "parent": 5, "depth": 3}
+{"type": "bb_open", "id": 7, "parent": 5, "depth": 3}
+{"type": "bb_open", "id": 7, "parent": 5, "depth": 3}
+{"type": "colgen", "node": 7, "iter": 1, "cols": 2, "cuts": 0, "db": 1386.25, "mlp": 1607.95, "pb": 1552.6}
+{"type": "colgen", "node": 7, "iter": 2, "cols": 2, "cuts": 0, "db": 1524.1833, "mlp": 1588.05, "pb": 1552.6}
+{"type": "colgen", "node": 7, "iter": 3, "cols": 1, "cuts": 0, "db": 1548.9667, "mlp": 1588.05, "pb": 1552.6}
+{"type": "colgen", "node": 7, "iter": 4, "cols": 1, "cuts": 0, "db": 1575.9667, "mlp": 1588.05, "pb": 1552.6}
+{"type": "bb_close", "id": 7, "db": 1575.966667, "pb": 1552.6, "status": "pruned"}
+{"type": "bb_open", "id": 6, "parent": 5, "depth": 3}
+{"type": "colgen", "node": 6, "iter": 1, "cols": 5, "cuts": 0, "db": 890.1917, "mlp": 1564.1, "pb": 1552.6}
+{"type": "colgen", "node": 6, "iter": 2, "cols": 3, "cuts": 0, "db": 1205.45, "mlp": 1564.1, "pb": 1552.6}
+{"type": "colgen", "node": 6, "iter": 3, "cols": 2, "cuts": 0, "db": 1503.46, "mlp": 1564.1, "pb": 1552.6}
+{"type": "colgen", "node": 6, "iter": 4, "cols": 3, "cuts": 0, "db": 1530.2, "mlp": 1564.1, "pb": 1552.6}
+{"type": "colgen", "node": 6, "iter": 5, "cols": 4, "cuts": 0, "db": 1521.9, "mlp": 1564.1, "pb": 1552.6}
+{"type": "colgen", "node": 6, "iter": 6, "cols": 1, "cuts": 0, "db": 1540.1, "mlp": 1564.1, "pb": 1552.6}
+{"type": "colgen", "node": 6, "iter": 7, "cols": 0, "cuts": 0, "db": 1564.1, "mlp": 1564.1, "pb": 1552.6}
+{"type": "bb_close", "id": 6, "db": 1564.1, "pb": 1552.6, "status": "pruned"}
+{"type": "bb_open", "id": 4, "parent": 3, "depth": 2}
+{"type": "colgen", "node": 4, "iter": 1, "cols": 6, "cuts": 0, "db": 1461.7, "mlp": 1607.3, "pb": 1552.6}
+{"type": "colgen", "node": 4, "iter": 2, "cols": 4, "cuts": 0, "db": 1457.8333, "mlp": 1571.6, "pb": 1552.6}
+{"type": "colgen", "node": 4, "iter": 3, "cols": 4, "cuts": 0, "db": 1506.95, "mlp": 1571.6, "pb": 1552.6}
+{"type": "colgen", "node": 4, "iter": 4, "cols": 1, "cuts": 0, "db": 1564.52, "mlp": 1571.6, "pb": 1552.6}
+{"type": "bb_close", "id": 4, "db": 1564.52, "pb": 1552.6, "status": "pruned"}
+{"type": "bb_open", "id": 2, "parent": 1, "depth": 1}
+{"type": "colgen", "node": 2, "iter": 1, "cols": 4, "cuts": 0, "db": 1329.3, "mlp": 1492.3, "pb": 1552.6}
+{"type": "colgen", "node": 2, "iter": 2, "cols": 3, "cuts": 0, "db": 1457.0, "mlp": 1492.3, "pb": 1552.6}
+{"type": "colgen", "node": 2, "iter": 3, "cols": 1, "cuts": 0, "db": 1470.7, "mlp": 1484.95, "pb": 1552.6}
+{"type": "colgen", "node": 2, "iter": 4, "cols": 2, "cuts": 0, "db": 1479.275, "mlp": 1484.95, "pb": 1552.6}
+{"type": "colgen", "node": 2, "iter": 5, "cols": 1, "cuts": 0, "db": 1484.35, "mlp": 1484.95, "pb": 1552.6}
+{"type": "colgen", "node": 2, "iter": 6, "cols": 1, "cuts": 0, "db": 1484.35, "mlp": 1484.95, "pb": 1552.6}
+{"type": "colgen", "node": 2, "iter": 7, "cols": 0, "cuts": 0, "db": 1484.65, "mlp": 1484.65, "pb": 1552.6}
+{"type": "bb_close", "id": 2, "db": 1484.65, "pb": 1552.6, "status": "branched"}
+{"type": "bb_open", "id": 8, "parent": 2, "depth": 2}
+{"type": "bb_open", "id": 9, "parent": 2, "depth": 2}
+{"type": "bb_open", "id": 9, "parent": 2, "depth": 2}
+{"type": "colgen", "node": 9, "iter": 1, "cols": 4, "cuts": 0, "db": 1274.9333, "mlp": 1545.7333, "pb": 1552.6}
+{"type": "colgen", "node": 9, "iter": 2, "cols": 4, "cuts": 0, "db": 1442.9941, "mlp": 1545.2588, "pb": 1552.6}
+{"type": "colgen", "node": 9, "iter": 3, "cols": 4, "cuts": 0, "db": 1472.64, "mlp": 1541.7133, "pb": 1552.6}
+{"type": "log", "text": "[ Info: Improving primal solution with value 1502.9 is found during column generation"}
+{"type": "colgen", "node": 9, "iter": 4, "cols": 3, "cuts": 0, "db": 1494.4333, "mlp": 1502.9, "pb": 1502.9}
+{"type": "colgen", "node": 9, "iter": 5, "cols": 0, "cuts": 0, "db": 1502.9, "mlp": 1502.9, "pb": 1502.9}
+{"type": "bb_close", "id": 9, "db": 1502.9, "pb": 1502.9, "status": "optimal"}
+{"type": "bb_open", "id": 8, "parent": 2, "depth": 2}
+{"type": "colgen", "node": 8, "iter": 1, "cols": 5, "cuts": 0, "db": 1245.9467, "mlp": 1535.0867, "pb": 1502.9}
+{"type": "colgen", "node": 8, "iter": 2, "cols": 2, "cuts": 0, "db": 1473.4333, "mlp": 1508.8333, "pb": 1502.9}
+{"type": "colgen", "node": 8, "iter": 3, "cols": 2, "cuts": 0, "db": 1465.5, "mlp": 1499.9, "pb": 1502.9}
+{"type": "colgen", "node": 8, "iter": 4, "cols": 0, "cuts": 0, "db": 1496.15, "mlp": 1496.15, "pb": 1502.9}
+{"type": "bb_close", "id": 8, "db": 1496.15, "pb": 1502.9, "status": "branched"}
+{"type": "bb_open", "id": 10, "parent": 8, "depth": 3}
+{"type": "bb_open", "id": 11, "parent": 8, "depth": 3}
+{"type": "bb_open", "id": 11, "parent": 8, "depth": 3}
+{"type": "colgen", "node": 11, "iter": 1, "cols": 4, "cuts": 0, "db": 1428.01, "mlp": 1508.14, "pb": 1502.9}
+{"type": "colgen", "node": 11, "iter": 2, "cols": 3, "cuts": 0, "db": 1472.9, "mlp": 1501.9667, "pb": 1502.9}
+{"type": "log", "text": "[ Info: Improving primal solution with value 1496.8999999999999 is found during column generation"}
+{"type": "colgen", "node": 11, "iter": 3, "cols": 2, "cuts": 0, "db": 1484.0333, "mlp": 1496.9, "pb": 1496.9}
+{"type": "colgen", "node": 11, "iter": 4, "cols": 1, "cuts": 0, "db": 1493.9667, "mlp": 1496.9, "pb": 1496.9}
+{"type": "colgen", "node": 11, "iter": 5, "cols": 0, "cuts": 0, "db": 1496.9, "mlp": 1496.9, "pb": 1496.9}
+{"type": "bb_close", "id": 11, "db": 1496.9, "pb": 1496.9, "status": "optimal"}
+{"type": "bb_open", "id": 10, "parent": 8, "depth": 3}
+{"type": "colgen", "node": 10, "iter": 1, "cols": 3, "cuts": 0, "db": 1153.14, "mlp": 1526.4, "pb": 1496.9}
+{"type": "colgen", "node": 10, "iter": 2, "cols": 2, "cuts": 0, "db": 1337.9, "mlp": 1526.4, "pb": 1496.9}
+{"type": "colgen", "node": 10, "iter": 3, "cols": 2, "cuts": 0, "db": 1392.7875, "mlp": 1505.975, "pb": 1496.9}
+{"type": "colgen", "node": 10, "iter": 4, "cols": 2, "cuts": 0, "db": 1445.3313, "mlp": 1505.975, "pb": 1496.9}
+{"type": "colgen", "node": 10, "iter": 5, "cols": 1, "cuts": 0, "db": 1497.5, "mlp": 1500.975, "pb": 1496.9}
+{"type": "bb_close", "id": 10, "db": 1497.5, "pb": 1496.9, "status": "pruned"}
+{"type": "log", "text": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"}
+{"type": "log", "text": "                                 Time                    Allocations      "}
+{"type": "log", "text": "                        \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500   \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"}
+{"type": "log", "text": "   Tot / % measured:       5124087h /   0.0%          2.99GiB /  49.3%    "}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Section         ncalls     time    %tot     avg     alloc    %tot      avg"}
+{"type": "log", "text": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"}
+{"type": "log", "text": "Coluna               1    12.9s  100.0%   12.9s   1.47GiB  100.0%  1.47GiB"}
+{"type": "log", "text": "  SolveLpForm       72    662ms    5.1%  9.20ms   54.1MiB    3.6%   770KiB"}
+{"type": "log", "text": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"}
+{"type": "log", "text": "[ Info: Terminated"}
+{"type": "log", "text": "[ Info: Primal bound: 1496.8999999999999"}
+{"type": "log", "text": "[ Info: Dual bound: 1496.9000000100004"}
+{"type": "log", "text": "termination status = OPTIMAL"}
+{"type": "log", "text": "primal status      = FEASIBLE_POINT"}
+{"type": "log", "text": "objective value    = 1496.8999999999999"}
+{"type": "result", "status": "OPTIMAL", "objective": 1496.8999999999999, "db": 1454.219999999994, "pb": 1496.8999999999999, "gap": 0.02851225866791768, "runtime": 17.565, "nodes": -1}
+{"type": "done"}

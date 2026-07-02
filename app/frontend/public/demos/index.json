@@ -1,0 +1,56 @@
+[
+  {
+    "label": "toy_4f_10c_s42",
+    "path": "benchmark/CFLP/toy-example/toy_4f_10c_s42.txt",
+    "problem": "CFLP",
+    "group": "toy-example",
+    "num_agents": 4,
+    "num_tasks": 10,
+    "num_pairs": 31
+  },
+  {
+    "label": "toy_5f_12c_s42",
+    "path": "benchmark/CFLP/toy-example/toy_5f_12c_s42.txt",
+    "problem": "CFLP",
+    "group": "toy-example",
+    "num_agents": 5,
+    "num_tasks": 12,
+    "num_pairs": 49
+  },
+  {
+    "label": "toy_6f_14c_s42",
+    "path": "benchmark/CFLP/toy-example/toy_6f_14c_s42.txt",
+    "problem": "CFLP",
+    "group": "toy-example",
+    "num_agents": 6,
+    "num_tasks": 14,
+    "num_pairs": 64
+  },
+  {
+    "label": "toy_3m_8j_s42",
+    "path": "benchmark/GAP/toy-example/toy_3m_8j_s42.json",
+    "problem": "GAP",
+    "group": "toy-example",
+    "num_agents": 3,
+    "num_tasks": 8,
+    "num_pairs": 24
+  },
+  {
+    "label": "toy_4m_10j_s42",
+    "path": "benchmark/GAP/toy-example/toy_4m_10j_s42.json",
+    "problem": "GAP",
+    "group": "toy-example",
+    "num_agents": 4,
+    "num_tasks": 10,
+    "num_pairs": 40
+  },
+  {
+    "label": "toy_5m_12j_s42",
+    "path": "benchmark/GAP/toy-example/toy_5m_12j_s42.json",
+    "problem": "GAP",
+    "group": "toy-example",
+    "num_agents": 5,
+    "num_tasks": 12,
+    "num_pairs": 60
+  }
+]

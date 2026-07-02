@@ -1,0 +1,18 @@
+benchmark/pglib-us/
+benchmark/CFLP/cap-10/
+
+markdown/
+.codegraph
+
+# Backend
+app/backend/experiments/
+app/backend/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Frontend
+app/frontend/node_modules/
+app/frontend/dist/
+
+# Julia
+Manifest.toml

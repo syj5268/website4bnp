@@ -1,0 +1,70 @@
+{"type": "log", "text": "Loading GAP data: /home/yoonju/aiscientist/aiscientist-coluna/benchmark/GAP/toy-example/toy_5m_12j_s42.json"}
+{"type": "log", "text": "Set parameter WLSAccessID"}
+{"type": "log", "text": "Set parameter WLSSecret"}
+{"type": "log", "text": "Set parameter LicenseID to value 2803620"}
+{"type": "log", "text": "Academic license 2803620 - for non-commercial use only - registered to sy___@kaist.ac.kr"}
+{"type": "log", "text": "Optimizing original GAP formulation..."}
+{"type": "log", "text": "Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - \"Ubuntu 22.04.5 LTS\")"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "CPU model: AMD Ryzen 9 5900X 12-Core Processor, instruction set [SSE2|AVX|AVX2]"}
+{"type": "log", "text": "Thread count: 12 physical cores, 24 logical processors, using up to 24 threads"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Academic license 2803620 - for non-commercial use only - registered to sy___@kaist.ac.kr"}
+{"type": "log", "text": "Optimize a model with 17 rows, 60 columns and 120 nonzeros (Min)"}
+{"type": "log", "text": "Model fingerprint: 0xda3ebfce"}
+{"type": "log", "text": "Model has 60 linear objective coefficients"}
+{"type": "log", "text": "Variable types: 0 continuous, 60 integer (60 binary)"}
+{"type": "log", "text": "Coefficient statistics:"}
+{"type": "log", "text": "  Matrix range     [1e+00, 1e+01]"}
+{"type": "log", "text": "  Objective range  [1e+01, 1e+02]"}
+{"type": "log", "text": "  Bounds range     [0e+00, 0e+00]"}
+{"type": "log", "text": "  RHS range        [1e+00, 2e+01]"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Found heuristic solution: objective 500.0000000"}
+{"type": "log", "text": "Presolve time: 0.00s"}
+{"type": "log", "text": "Presolved: 17 rows, 60 columns, 120 nonzeros"}
+{"type": "log", "text": "Variable types: 0 continuous, 60 integer (60 binary)"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Root relaxation: objective 3.397333e+02, 15 iterations, 0.00 seconds (0.00 work units)"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "    Nodes    |    Current Node    |     Objective Bounds      |     Work"}
+{"type": "log", "text": " Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "     0     0  339.73333    0    4  500.00000  339.73333  32.1%     -    0s"}
+{"type": "log", "text": "H    0     0                     382.0000000  339.73333  11.1%     -    0s"}
+{"type": "log", "text": "H    0     0                     363.0000000  339.73333  6.41%     -    0s"}
+{"type": "log", "text": "*    0     0               0     361.0000000  361.00000  0.00%     -    0s"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Cutting planes:"}
+{"type": "log", "text": "  Gomory: 1"}
+{"type": "log", "text": "  Cover: 2"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Explored 1 nodes (17 simplex iterations) in 0.00 seconds (0.00 work units)"}
+{"type": "log", "text": "Thread count was 24 (of 24 available processors)"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Solution count 4: 361 363 382 500 "}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Optimal solution found (tolerance 1.00e-04)"}
+{"type": "log", "text": "Best objective 3.610000000000e+02, best bound 3.610000000000e+02, gap 0.0000%"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "User-callback calls 44, time in user-callback 0.00 sec"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Termination status = OPTIMAL"}
+{"type": "log", "text": "Primal status      = FEASIBLE_POINT"}
+{"type": "log", "text": "Objective value    = 361.0"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Assignments:"}
+{"type": "log", "text": "job 1 -> machine 5"}
+{"type": "log", "text": "job 2 -> machine 5"}
+{"type": "log", "text": "job 3 -> machine 4"}
+{"type": "log", "text": "job 4 -> machine 1"}
+{"type": "log", "text": "job 5 -> machine 3"}
+{"type": "log", "text": "job 6 -> machine 3"}
+{"type": "log", "text": "job 7 -> machine 1"}
+{"type": "log", "text": "job 8 -> machine 3"}
+{"type": "log", "text": "job 9 -> machine 1"}
+{"type": "log", "text": "job 10 -> machine 2"}
+{"type": "log", "text": "job 11 -> machine 3"}
+{"type": "log", "text": "job 12 -> machine 4"}
+{"type": "result", "status": "OPTIMAL", "objective": 361.0, "db": null, "pb": 361.0, "gap": null, "runtime": 0.045, "nodes": -1}
+{"type": "done"}

@@ -1,0 +1,61 @@
+{"type": "log", "text": "loading data: /home/yoonju/aiscientist/aiscientist-coluna/benchmark/CFLP/toy-example/toy_5f_12c_s42.txt"}
+{"type": "log", "text": "facilities : 5  clients : 12  valid pairs : 49"}
+{"type": "log", "text": "building model"}
+{"type": "log", "text": "Set parameter WLSAccessID"}
+{"type": "log", "text": "Set parameter WLSSecret"}
+{"type": "log", "text": "Set parameter LicenseID to value 2803620"}
+{"type": "log", "text": "Academic license 2803620 - for non-commercial use only - registered to sy___@kaist.ac.kr"}
+{"type": "log", "text": "optimizing"}
+{"type": "log", "text": "Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - \"Ubuntu 22.04.5 LTS\")"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "CPU model: AMD Ryzen 9 5900X 12-Core Processor, instruction set [SSE2|AVX|AVX2]"}
+{"type": "log", "text": "Thread count: 12 physical cores, 24 logical processors, using up to 24 threads"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Academic license 2803620 - for non-commercial use only - registered to sy___@kaist.ac.kr"}
+{"type": "log", "text": "Optimize a model with 17 rows, 54 columns and 103 nonzeros (Min)"}
+{"type": "log", "text": "Model fingerprint: 0x70ed8744"}
+{"type": "log", "text": "Model has 54 linear objective coefficients"}
+{"type": "log", "text": "Variable types: 0 continuous, 54 integer (54 binary)"}
+{"type": "log", "text": "Coefficient statistics:"}
+{"type": "log", "text": "  Matrix range     [1e+00, 2e+01]"}
+{"type": "log", "text": "  Objective range  [1e+01, 2e+02]"}
+{"type": "log", "text": "  Bounds range     [0e+00, 0e+00]"}
+{"type": "log", "text": "  RHS range        [1e+00, 1e+00]"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Found heuristic solution: objective 1955.7000000"}
+{"type": "log", "text": "Presolve time: 0.00s"}
+{"type": "log", "text": "Presolved: 17 rows, 54 columns, 103 nonzeros"}
+{"type": "log", "text": "Variable types: 0 continuous, 54 integer (54 binary)"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Root relaxation: objective 1.066333e+03, 22 iterations, 0.00 seconds (0.00 work units)"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "    Nodes    |    Current Node    |     Objective Bounds      |     Work"}
+{"type": "log", "text": " Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "     0     0 1066.33333    0    4 1955.70000 1066.33333  45.5%     -    0s"}
+{"type": "log", "text": "H    0     0                    1533.0000000 1066.33333  30.4%     -    0s"}
+{"type": "log", "text": "H    0     0                    1511.6000000 1066.33333  29.5%     -    0s"}
+{"type": "log", "text": "H    0     0                    1317.7000000 1066.33333  19.1%     -    0s"}
+{"type": "log", "text": "     0     0 1317.70000    0    4 1317.70000 1317.70000  0.00%     -    0s"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Cutting planes:"}
+{"type": "log", "text": "  Cover: 3"}
+{"type": "log", "text": "  Clique: 7"}
+{"type": "log", "text": "  StrongCG: 3"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Explored 1 nodes (32 simplex iterations) in 0.00 seconds (0.00 work units)"}
+{"type": "log", "text": "Thread count was 24 (of 24 available processors)"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Solution count 4: 1317.7 1511.6 1533 1955.7 "}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Optimal solution found (tolerance 1.00e-04)"}
+{"type": "log", "text": "Best objective 1.317700000000e+03, best bound 1.317700000000e+03, gap 0.0000%"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "User-callback calls 46, time in user-callback 0.00 sec"}
+{"type": "log", "text": "termination status = OPTIMAL"}
+{"type": "log", "text": "primal status      = FEASIBLE_POINT"}
+{"type": "log", "text": "objective value    = 1317.7"}
+{"type": "log", "text": ""}
+{"type": "log", "text": "Opened facilities (2): [1, 5]"}
+{"type": "result", "status": "OPTIMAL", "objective": 1317.7, "db": null, "pb": 1317.7, "gap": null, "runtime": 0.042, "nodes": -1}
+{"type": "done"}

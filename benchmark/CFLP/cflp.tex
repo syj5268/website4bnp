@@ -1,0 +1,26 @@
+Let $I$ denote the set of candidate facilities and $J$ denote the set of clients.
+Let $A \subseteq I \times J$ be the set of feasible facility--client assignment pairs.
+For each facility $i \in I$, let $f_i$ be the fixed opening cost and $Q_i$ be the facility capacity.
+For each client $j \in J$, let $d_j$ be the demand of client $j$.
+For each feasible pair $(i,j) \in A$, let $c_{ij}$ be the assignment cost of serving client $j$ from facility $i$.
+
+We define two binary decision variables.
+Variable $y_i$ equals 1 if facility $i$ is opened, and 0 otherwise.
+Variable $x_{ij}$ equals 1 if client $j$ is assigned to facility $i$, and 0 otherwise.
+
+\begin{align}
+\min \quad 
+& \sum_{i \in I} f_i y_i 
+  + \sum_{(i,j) \in A} c_{ij} x_{ij} \\[2mm]
+\text{s.t.} \quad
+& \sum_{j : (i,j) \in A} d_j x_{ij}
+  \leq Q_i y_i,
+  && \forall i \in I, \\[2mm]
+& \sum_{i : (i,j) \in A} x_{ij}
+  = 1,
+  && \forall j \in J, \\[2mm]
+& x_{ij} \in \{0,1\},
+  && \forall (i,j) \in A, \\[2mm]
+& y_i \in \{0,1\},
+  && \forall i \in I.
+\end{align}

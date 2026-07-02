@@ -1,0 +1,570 @@
+{
+  "decomp": "client",
+  "problem": "CFLP",
+  "num_agents": 4,
+  "num_tasks": 10,
+  "constraints": [
+    {
+      "name": "assign[1]",
+      "role": "sub",
+      "block": 1,
+      "kind": "assignment"
+    },
+    {
+      "name": "assign[2]",
+      "role": "sub",
+      "block": 2,
+      "kind": "assignment"
+    },
+    {
+      "name": "assign[3]",
+      "role": "sub",
+      "block": 3,
+      "kind": "assignment"
+    },
+    {
+      "name": "assign[4]",
+      "role": "sub",
+      "block": 4,
+      "kind": "assignment"
+    },
+    {
+      "name": "assign[5]",
+      "role": "sub",
+      "block": 5,
+      "kind": "assignment"
+    },
+    {
+      "name": "assign[6]",
+      "role": "sub",
+      "block": 6,
+      "kind": "assignment"
+    },
+    {
+      "name": "assign[7]",
+      "role": "sub",
+      "block": 7,
+      "kind": "assignment"
+    },
+    {
+      "name": "assign[8]",
+      "role": "sub",
+      "block": 8,
+      "kind": "assignment"
+    },
+    {
+      "name": "assign[9]",
+      "role": "sub",
+      "block": 9,
+      "kind": "assignment"
+    },
+    {
+      "name": "assign[10]",
+      "role": "sub",
+      "block": 10,
+      "kind": "assignment"
+    },
+    {
+      "name": "cap[1]",
+      "role": "master",
+      "block": null,
+      "kind": "capacity"
+    },
+    {
+      "name": "cap[2]",
+      "role": "master",
+      "block": null,
+      "kind": "capacity"
+    },
+    {
+      "name": "cap[3]",
+      "role": "master",
+      "block": null,
+      "kind": "capacity"
+    },
+    {
+      "name": "cap[4]",
+      "role": "master",
+      "block": null,
+      "kind": "capacity"
+    }
+  ],
+  "variables": [
+    {
+      "name": "y[1]",
+      "role": "master",
+      "block": null,
+      "kind": "y"
+    },
+    {
+      "name": "y[2]",
+      "role": "master",
+      "block": null,
+      "kind": "y"
+    },
+    {
+      "name": "y[3]",
+      "role": "master",
+      "block": null,
+      "kind": "y"
+    },
+    {
+      "name": "y[4]",
+      "role": "master",
+      "block": null,
+      "kind": "y"
+    },
+    {
+      "name": "x[1,1]",
+      "role": "sub",
+      "block": 1,
+      "kind": "x"
+    },
+    {
+      "name": "x[1,2]",
+      "role": "sub",
+      "block": 1,
+      "kind": "x"
+    },
+    {
+      "name": "x[1,3]",
+      "role": "sub",
+      "block": 1,
+      "kind": "x"
+    },
+    {
+      "name": "x[1,4]",
+      "role": "sub",
+      "block": 1,
+      "kind": "x"
+    },
+    {
+      "name": "x[2,1]",
+      "role": "sub",
+      "block": 2,
+      "kind": "x"
+    },
+    {
+      "name": "x[2,2]",
+      "role": "sub",
+      "block": 2,
+      "kind": "x"
+    },
+    {
+      "name": "x[2,3]",
+      "role": "sub",
+      "block": 2,
+      "kind": "x"
+    },
+    {
+      "name": "x[3,1]",
+      "role": "sub",
+      "block": 3,
+      "kind": "x"
+    },
+    {
+      "name": "x[3,2]",
+      "role": "sub",
+      "block": 3,
+      "kind": "x"
+    },
+    {
+      "name": "x[3,3]",
+      "role": "sub",
+      "block": 3,
+      "kind": "x"
+    },
+    {
+      "name": "x[3,4]",
+      "role": "sub",
+      "block": 3,
+      "kind": "x"
+    },
+    {
+      "name": "x[4,1]",
+      "role": "sub",
+      "block": 4,
+      "kind": "x"
+    },
+    {
+      "name": "x[4,2]",
+      "role": "sub",
+      "block": 4,
+      "kind": "x"
+    },
+    {
+      "name": "x[4,3]",
+      "role": "sub",
+      "block": 4,
+      "kind": "x"
+    },
+    {
+      "name": "x[4,4]",
+      "role": "sub",
+      "block": 4,
+      "kind": "x"
+    },
+    {
+      "name": "x[5,1]",
+      "role": "sub",
+      "block": 5,
+      "kind": "x"
+    },
+    {
+      "name": "x[5,4]",
+      "role": "sub",
+      "block": 5,
+      "kind": "x"
+    },
+    {
+      "name": "x[6,1]",
+      "role": "sub",
+      "block": 6,
+      "kind": "x"
+    },
+    {
+      "name": "x[6,4]",
+      "role": "sub",
+      "block": 6,
+      "kind": "x"
+    },
+    {
+      "name": "x[7,1]",
+      "role": "sub",
+      "block": 7,
+      "kind": "x"
+    },
+    {
+      "name": "x[7,2]",
+      "role": "sub",
+      "block": 7,
+      "kind": "x"
+    },
+    {
+      "name": "x[7,4]",
+      "role": "sub",
+      "block": 7,
+      "kind": "x"
+    },
+    {
+      "name": "x[8,1]",
+      "role": "sub",
+      "block": 8,
+      "kind": "x"
+    },
+    {
+      "name": "x[8,2]",
+      "role": "sub",
+      "block": 8,
+      "kind": "x"
+    },
+    {
+      "name": "x[8,3]",
+      "role": "sub",
+      "block": 8,
+      "kind": "x"
+    },
+    {
+      "name": "x[8,4]",
+      "role": "sub",
+      "block": 8,
+      "kind": "x"
+    },
+    {
+      "name": "x[9,1]",
+      "role": "sub",
+      "block": 9,
+      "kind": "x"
+    },
+    {
+      "name": "x[9,2]",
+      "role": "sub",
+      "block": 9,
+      "kind": "x"
+    },
+    {
+      "name": "x[10,2]",
+      "role": "sub",
+      "block": 10,
+      "kind": "x"
+    },
+    {
+      "name": "x[10,3]",
+      "role": "sub",
+      "block": 10,
+      "kind": "x"
+    },
+    {
+      "name": "x[10,4]",
+      "role": "sub",
+      "block": 10,
+      "kind": "x"
+    }
+  ],
+  "nonzeros": [
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      2,
+      14
+    ],
+    [
+      3,
+      15
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      3,
+      17
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      4,
+      19
+    ],
+    [
+      4,
+      20
+    ],
+    [
+      5,
+      21
+    ],
+    [
+      5,
+      22
+    ],
+    [
+      6,
+      23
+    ],
+    [
+      6,
+      24
+    ],
+    [
+      6,
+      25
+    ],
+    [
+      7,
+      26
+    ],
+    [
+      7,
+      27
+    ],
+    [
+      7,
+      28
+    ],
+    [
+      7,
+      29
+    ],
+    [
+      8,
+      30
+    ],
+    [
+      8,
+      31
+    ],
+    [
+      9,
+      32
+    ],
+    [
+      9,
+      33
+    ],
+    [
+      9,
+      34
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      10,
+      21
+    ],
+    [
+      10,
+      23
+    ],
+    [
+      10,
+      26
+    ],
+    [
+      10,
+      30
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      11,
+      9
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      11,
+      24
+    ],
+    [
+      11,
+      27
+    ],
+    [
+      11,
+      31
+    ],
+    [
+      11,
+      32
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      12,
+      28
+    ],
+    [
+      12,
+      33
+    ],
+    [
+      13,
+      3
+    ],
+    [
+      13,
+      7
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      13,
+      20
+    ],
+    [
+      13,
+      22
+    ],
+    [
+      13,
+      25
+    ],
+    [
+      13,
+      29
+    ],
+    [
+      13,
+      34
+    ]
+  ]
+}
