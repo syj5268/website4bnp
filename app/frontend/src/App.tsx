@@ -77,12 +77,18 @@ export default function App() {
   const compactModeRef = useRef(false)
   const prevProblemRef = useRef<string | null>(null)
 
-  // Load instances on mount.
+  // Load instances on mount and auto-select the first one.
   useEffect(() => {
     provider.current.fetchInstances()
       .then((data) => {
         setInstances(data)
-        if (data.length > 0) setSelectedProblem(data[0].problem)
+        if (data.length > 0) {
+          const first = data[0]
+          setSelectedProblem(first.problem)
+          setSelected(first)
+          setDecomp(DEFAULT_DECOMP[first.problem] ?? 'facility')
+          setActiveTab('formulation')
+        }
       })
       .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)))
   }, [])
